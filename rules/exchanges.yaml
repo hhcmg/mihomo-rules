@@ -1,0 +1,6 @@
+payload:
+  - GEOSITE,binance
+  - GEOSITE,okx
+  - DOMAIN-SUFFIX,neverless.com
+  - DOMAIN-SUFFIX,coinbase.com
+  - DOMAIN-SUFFIX,kraken.com

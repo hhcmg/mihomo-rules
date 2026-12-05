@@ -1,0 +1,21 @@
+payload:
+  - GEOSITE,elsevier
+  - GEOSITE,sciencedirect
+  - GEOSITE,springer
+  - GEOSITE,taylorfrancis
+  - DOMAIN-SUFFIX,nature.com
+  - DOMAIN-SUFFIX,biomedcentral.com
+  - DOMAIN-SUFFIX,thelancet.com
+  - DOMAIN-SUFFIX,wiley.com
+  - DOMAIN-SUFFIX,literatumonline.com
+  - DOMAIN-SUFFIX,sagepub.com
+  - DOMAIN-SUFFIX,science.org
+  - DOMAIN-SUFFIX,sciencemag.org
+  - DOMAIN-SUFFIX,acs.org
+  - DOMAIN-SUFFIX,rsc.org
+  - DOMAIN-SUFFIX,oup.com
+  - DOMAIN-SUFFIX,cambridge.org
+  - DOMAIN-SUFFIX,mdpi.com
+  - DOMAIN-SUFFIX,frontiersin.org
+  - DOMAIN-SUFFIX,plos.org
+  - DOMAIN-SUFFIX,doi.org

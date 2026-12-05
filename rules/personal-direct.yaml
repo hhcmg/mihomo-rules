@@ -1,0 +1,12 @@
+payload:
+  # 个人直连。clarivate.com 同时匹配 access.clarivate.com。
+  - DOMAIN-SUFFIX,clarivate.com
+  - DOMAIN-SUFFIX,clarivate.cn
+  - DOMAIN-SUFFIX,webofscience.com
+  - DOMAIN-SUFFIX,webofknowledge.com
+  - DOMAIN-SUFFIX,spaceship.com
+  - DOMAIN-SUFFIX,uuuz.de
+  - DOMAIN-SUFFIX,netcup.com
+  - DOMAIN-SUFFIX,ovhcloud.com
+  - DOMAIN,console.po0.io
+  - DOMAIN-SUFFIX,greencloudvps.com

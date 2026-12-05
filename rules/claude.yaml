@@ -1,0 +1,21 @@
+payload:
+  # Claude 的服务域名和托管在第三方平台上的专属主机。
+  - DOMAIN-SUFFIX,anthropic.com
+  - DOMAIN-SUFFIX,claude.ai
+  - DOMAIN-SUFFIX,claude.com
+  - DOMAIN-SUFFIX,clau.de
+  - DOMAIN-SUFFIX,claudemcpclient.com
+  - DOMAIN-SUFFIX,claudemcpcontent.com
+  - DOMAIN-SUFFIX,claudeusercontent.com
+  - DOMAIN,anthropic.auth0.com
+  - DOMAIN,anthropic-com.ghost.io
+  - DOMAIN,anthropic.com.cdn.cloudflare.net
+  - DOMAIN,servd-anthropic-website.b-cdn.net
+  # 官方 Claude API 入站地址，用于已知目标 IP；域名连接优先按上面匹配。
+  - IP-CIDR,160.79.104.0/23,no-resolve
+  - IP-CIDR,153.61.224.0/22,no-resolve
+  - IP-CIDR6,2607:6bc0::/48,no-resolve
+  # 下列域名同时服务其他网站。需要让其所有流量也使用 Claude 出口时，可按项取消注释。
+  # - DOMAIN-SUFFIX,hcaptcha.com
+  # - DOMAIN,browser-intake-us5-datadoghq.com
+  # - DOMAIN,http-intake.logs.us5.datadoghq.com
