@@ -1,14 +1,13 @@
 # Mihomo 分流规则
 
-供 Mihomo 和 FlClash 的 `classical` 规则提供方使用。规则文件列出匹配条件，主配置的 `RULE-SET` 决定命中后的出口。
+新版分流模板从本仓库引用两个 `classical` 规则集。规则集列出匹配条件，主配置的 `RULE-SET` 决定命中后的出口。
 
 | 规则集 | 匹配范围 | 原始文件 |
 | --- | --- | --- |
-| `personal-direct` | 个人直连清单，含 Web of Science、Clarivate 和指定的服务商网站 | [YAML](https://raw.githubusercontent.com/hhcmg/mihomo-rules/main/rules/personal-direct.yaml) |
+| `personal-direct` | `clarivate.cn` 和六个指定的服务商域名 | [YAML](https://raw.githubusercontent.com/hhcmg/mihomo-rules/main/rules/personal-direct.yaml) |
 | `claude` | Claude 专用域名和 API 入站地址，另有三条可选的共享服务规则 | [YAML](https://raw.githubusercontent.com/hhcmg/mihomo-rules/main/rules/claude.yaml) |
-| `paypal` | PayPal 的 GeoSite 域名 | [YAML](https://raw.githubusercontent.com/hhcmg/mihomo-rules/main/rules/paypal.yaml) |
-| `exchanges` | 币安、欧易、Neverless、Coinbase 和 Kraken | [YAML](https://raw.githubusercontent.com/hhcmg/mihomo-rules/main/rules/exchanges.yaml) |
-| `academic` | Elsevier、ScienceDirect、Springer、Taylor & Francis 及其他学术出版平台 | [YAML](https://raw.githubusercontent.com/hhcmg/mihomo-rules/main/rules/academic.yaml) |
+
+新版模板直接用 GeoSite 匹配 PayPal、加密货币服务（`category-cryptocurrency`）和学术网站，另用 `DOMAIN-SUFFIX,neverless.com` 补充 Neverless。旧版订阅仍可使用原有的三个规则集地址。[paypal.yaml](https://raw.githubusercontent.com/hhcmg/mihomo-rules/main/rules/paypal.yaml) · [exchanges.yaml](https://raw.githubusercontent.com/hhcmg/mihomo-rules/main/rules/exchanges.yaml) · [academic.yaml](https://raw.githubusercontent.com/hhcmg/mihomo-rules/main/rules/academic.yaml)
 
 ## 在配置中使用
 
@@ -28,7 +27,7 @@ rules:
   - RULE-SET,personal-direct,DIRECT
 ```
 
-添加其他规则集时，替换名称、`url` 和 `path`，并在 `RULE-SET` 行填写主配置中已有的策略组名。使用 `GEOSITE` 的条目依赖客户端加载的 `geosite.dat`。
+添加 Claude 规则集时，将提供方名称和两个文件路径中的 `personal-direct` 改为 `claude`，并在 `RULE-SET` 行填写对应的提供方名称和策略组名。模板中的 `GEOSITE` 规则依赖客户端加载的 GeoSite 数据。
 
 ## 添加域名
 
