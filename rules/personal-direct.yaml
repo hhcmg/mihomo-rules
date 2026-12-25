@@ -6,4 +6,4 @@ payload:
   - DOMAIN-SUFFIX,ovhcloud.com
   - DOMAIN,console.po0.io
   - DOMAIN-SUFFIX,greencloudvps.com
-  - DOMAIN,cds.climate.copernicus.eu
+  - DOMAIN-SUFFIX,copernicus.eu
